@@ -11,7 +11,7 @@
     "skipLibCheck": true,
     "erasableSyntaxOnly": true,
     "lib": [
-      "es2023"
+      "es2024"
     ],
     // We don't make use of tslib helpers, all syntax used is supported by target engine
     "importHelpers": false,
